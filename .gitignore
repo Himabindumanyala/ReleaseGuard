@@ -1,9 +1,10 @@
 # Environment files
 .env
+.env.*
+!.env.example
 
 # Dependencies
 node_modules/
-package-lock.json
 
 # Build artifacts
 dist/
